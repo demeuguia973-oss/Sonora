@@ -10,15 +10,9 @@
   "icons": [
     {
       "src": "IMG-20261215-WA9258.jpg",
-      "sizes": "192x192",
+      "sizes": "any",
       "type": "image/jpeg",
       "purpose": "any"
-    },
-    {
-      "src": "IMG-20261215-WA9258.jpg",
-      "sizes": "512x512",
-      "type": "image/jpeg",
-      "purpose": "maskable"
     }
   ]
 }
