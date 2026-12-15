@@ -1,6 +1,7 @@
 {
   "name": "Sonora",
   "short_name": "Sonora",
+  "description": "Aplicativo de streaming de música Sonora",
   "start_url": "/Sonora/index.html",
   "scope": "/Sonora/",
   "display": "standalone",
@@ -8,12 +9,7 @@
   "theme_color": "#0d0e0d",
   "icons": [
     {
-      "src": "https://githubusercontent.com",
-      "sizes": "96x96",
-      "type": "image/png"
-    },
-    {
-      "src": "https://wikimedia.org",
+      "src": "https://github.io",
       "sizes": "512x512",
       "type": "image/png"
     }
