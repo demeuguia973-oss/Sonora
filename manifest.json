@@ -1,0 +1,15 @@
+{
+  "name": "Sonora",
+  "short_name": "Sonora",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0d0e0d",
+  "theme_color": "#0d0e0d",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
