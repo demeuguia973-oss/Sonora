@@ -1,13 +1,19 @@
 {
   "name": "Sonora",
   "short_name": "Sonora",
-  "start_url": "index.html",
+  "start_url": "/Sonora/index.html",
+  "scope": "/Sonora/",
   "display": "standalone",
   "background_color": "#0d0e0d",
   "theme_color": "#0d0e0d",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "https://githubusercontent.com",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "https://wikimedia.org",
       "sizes": "512x512",
       "type": "image/png"
     }
